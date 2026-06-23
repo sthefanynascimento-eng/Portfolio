@@ -1,62 +1,124 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
 </head>
+
 <body>
     <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio Shefany</title>
-    <link rel="stylesheet" href="style.css">
+    <html lang="pt-BR">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfólio Shefany</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
 
-    <div class="container">
-
+    <body>
         <header>
-            <div class="logo">Sthefany R. Nascimento</div>
+            <p>Sthefany R. Nascimento</p>
 
             <nav>
-                <a href="#">About</a>
-                <a href="#">Projects</a>
-                <a href="#">Contacts</a>
+                <ul>
+                    <li><a href="sobremim.html">Sobre mim</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contatos">Contato</a></li>
+                </ul>
             </nav>
         </header>
 
-        <main>
-            <section class="content">
-                <span class="subtitle">PROJETOS</span>
+        <section>
+            <div class="info">
+                <p class="cargo">Desenvolvedor web</p>
+                <h1>Oi, meu nome é Sthefany</h1>
+                <p class="description">Atualmente tenho 16 anos e sou estudante de programação no Senai</p>
 
-                <h1>
-                    Olá, meu nome<br>
-                    é Sthefany
-                </h1>
-
-                <p>
-                    Atualmente tenho 16 anos e sou estudante de programação no Senai.
-                </p>
-
-                <div class="buttons">
-                    <button class="btn-primary">Projects</button>
-                    <button class="btn-outline">LinkedIn</button>
+                <div>
+                    <button class="btn-project"><a href="#projetos">Projetos</a></button>
+                    <button class="btn-ghost"><a
+                            href="https://www.google.com/aclk?sa=L&ai=DChsSEwj1v8nYz4uVAxU8aEgAHQ2eKvAYACICCAEQABoCY2U&ae=2&co=1&ase=2&gclid=EAIaIQobChMI9b_J2M-LlQMVPGhIAB0NnirwEAAYASAAEgI7M_D_BwE&cid=CAASugHkaNpxT6BePp1K1PgbkRI9t_-rPR-UFApIc04UuFq-8pmVv1i6sTzluapVvnuTAj_3tWkaxq-pWbxXd48Ftcr0wzPc2-UAt8Acj51jOCw99SZWP6utQFO__qlthKn9t9VfpzvUPZn5ytu9kA9VLtBgLhTChei6SBG3X4400lLKQ_Z4oSKARvpl5vWU2ySTMHTjI3TzDvJOrL7-_HvpZZOhFIWNdzLGe5juCg7QTFsoawzmyi3ApMt22rE&cce=2&category=acrcp_v1_71&sig=AOD64_1JTPn7MqWBKBnun8QqQBHcdXA5CA&q&nis=4&adurl&ved=2ahUKEwi1gsXYz4uVAxVaIbkGHZrEJ70Q0Qx6BAgNEAE">LinkedIn</a></button>
                 </div>
-            </section>
+            </div>
 
-            <section class="image-area">
-                <div class="shape"></div>
-                <img src="img/sthe.png" alt="Sthefany">
-            </section>
+            <div>
+                <img src="img/sthe.png" alt="sthe">
+            </div>
+        </section>
+
+
+        <main id="projetos">
+            <h2>projetos</h2>
+            <article>
+                <div class="info-projeto">
+                    <img src="img/player.png" alt="">
+                    <h3>Player da Sthe</h3>
+                    <p>Nesse projeto fizemos um site mostrando nossas musicas favoritas.</p>
+                    <a class="btn-ghost" href="">Veja mais</a>
+                </div>
+                <div> <img src="" alt="projeto 1"></div>
+            </article>
+
+            <article>
+                <div> <img src="img/pokemon.png" alt="projeto 2"></div>
+                <div class="info-projeto">
+                    <h3>Pokemon</h3>
+                    <p>Cramos um site de pokemon.</p>
+                    <a class="btn-ghost" href="">Veja mais</a>
+                </div>
+            </article>
+
+            <article>
+                <div class="info-projeto">
+                    <img src="img/site-evento.png" alt="">
+                    <h3>Site-evento</h3>
+                    <p>Esse site é para fazer um convite.</p>
+                    <a class="btn-ghost" href="">Veja mais</a>
+                </div>
+                <div> <img src="" alt="projeto 3"></div>
+            </article>
         </main>
 
-    </div>
+        <section id="contato">
+            <h2>Contato</h2>
 
-</body>
-</html>
+            <form action="">
+                <fieldset>
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome">
+
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email">
+
+                    <label for="mensagem">Mensagem</label>
+                    <input type="text" name="mensagem" id="mensagem">
+
+                    <input class="btn-project btn" type="submit">
+                </fieldset>
+            </form>
+
+            <footer>
+                <div>
+                    <img src="img/instagram.png" alt="insta">
+                    <img src="img/linkedIn.png" alt="LinkedIn">
+                    <img src="img/envelope.png" alt="email">
+                </div>
+                <p>Sthefany R. Nascimento</p>
+            </footer>
+
+        </section>
+
+    </body>
+
+    </html>
